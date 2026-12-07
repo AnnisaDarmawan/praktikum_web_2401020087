@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <title>Wireframe Admin - Daftar Buku</title>
+</head>
+<body>
+    <p><strong>[WIREFRAME RANCANGAN - bukan hasil program]</strong></p>
+
+    <h1>Daftar Buku</h1>
+    <p>Masuk sebagai Mahasiswa Praktikum (admin)</p>
+    <button type="button">Keluar</button>
+
+    <form method="GET" action="#" onsubmit="return false;">
+        <p>
+            <label for="cari">Cari judul</label>
+            <input type="text" id="cari" name="cari" value="Laravel">
+
+            <label for="kategori_id">Kategori</label>
+            <select id="kategori_id" name="kategori_id">
+                <option value="" selected>Semua</option>
+                <option value="">Pemrograman</option>
+                <option value="">Basis Data</option>
+            </select>
+
+            <button type="submit">Terapkan</button>
+        </p>
+    </form>
+
+    <p><a href="#">Tambah Buku</a></p>
+
+    <table border="1">
+        <tr>
+            <th>Kode</th>
+            <th>Judul</th>
+            <th>Kategori</th>
+            <th>Aksi</th>
+        </tr>
+        <tr>
+            <td>BK002</td>
+            <td>Belajar Laravel</td>
+            <td>Pemrograman</td>
+            <td>
+                <a href="#">Ubah</a>
+                <button type="button">Hapus</button>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
